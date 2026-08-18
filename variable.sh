@@ -1,8 +1,8 @@
 variable="Sanjay"
-echo $variable
+echo "My name is $variable"
 
 rollNo="24BCS10147"
-echo $rollNo
+echo "My roll no is $rollNo"
 
-comment="It's a comment"
-echo $comment
+comment="This is the third Session"
+echo "comment :  $comment"
